@@ -1,4 +1,4 @@
-type cardprops ={
+type cardprops =    {
     title: string;
     noOfCard:number;
     description:string;
